@@ -1,10 +1,20 @@
 # iPhone Duo Reveal Wallpaper
 
-A skill for creating a wallpaper that tells a second story when the phone opens. The right side works on its own. Unfold to see what the miniature is looking at.
+Create a single wallpaper that tells a story in two views. The right half stands alone on the outside screen. Opening the phone reveals the rest of the scene on the left.
 
 | Closed · right half | Open · full wallpaper |
 | :---: | :---: |
 | <img alt="A painted dragon miniature on a desk beside a rolled map and dice" src="assets/outside.png" width="268"> | <img alt="The map becomes a lava cavern where four adventurers face the living dragon" src="assets/red-dragon.png" width="536"> |
+
+**A natural 20.** With the phone closed, it’s game night. “Can we find the entrance?” a player asks. The d20 comes to rest beside a painted red dragon guarding a tiny stone arch. A perfect roll.
+
+Unfold the phone and follow the river off the map. Ink turns to lava, the little arch becomes a fortress gate, and four adventurers look up as a very real dragon lowers its head.
+
+*“You found the entrance,” says the game master. “And the dragon found you.”*
+
+## Reference gallery
+
+[Browse the iPhone Duo Wallpapers collection on Google Drive](https://drive.google.com/drive/folders/1eycABSQovAxGmkyb0hQW9yI4-yTK3Q_s?usp=drive_link). Try covering the left half of a wallpaper, then uncover it. Notice which detail connects the two views. Try the same trick with a different subject, palette, or style.
 
 ## Try it
 

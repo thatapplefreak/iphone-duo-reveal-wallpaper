@@ -23,10 +23,12 @@ The physical outer panel is **1398 × 2034** in portrait. It is slightly narrowe
 
 ## Plan the reveal
 
-Inspect the [outside view](assets/outside.png) first and then the [open example](assets/red-dragon.png). The miniature, map and room hold together on their own. Opening the image reveals the miniature's living counterpart. Use the examples to judge composition, pixel density and lighting. For revisions, use the full original provided by the user, never a thumbnail or a generated substitute.
+Use the [public wallpaper gallery](https://drive.google.com/drive/folders/1eycABSQovAxGmkyb0hQW9yI4-yTK3Q_s?usp=drive_link) as optional inspiration. If useful, look at one or two examples and notice how a detail in the closed view takes on a new meaning when opened. Follow the user's brief. Do not copy a composition or assume a fantasy theme, palette, or art style from the examples. If the gallery is unavailable, continue without it.
+
+The bundled [outside view](assets/outside.png) and [open view](assets/red-dragon.png) illustrate one possible reveal offline. For revisions, use the full original the user specified, never a thumbnail or a generated substitute.
 
 1. Pick one subject, one secret, and one object that connects them. Use the user's brief first. For “another like these,” choose a fresh subject; for a new direction, vary the premise as well as the palette. A dragon and a game table are examples, not requirements.
-2. For the tabletop series, frame a painted miniature on a round scenic base in a warm study on the right. Echo its motif in the book, banner, or shelf. Let a drawn route or river on a rolled map become a real path or waterway on the left. Reveal the living creature confronting four small adventurers in a habitat specific to it. Match the base to a landmark in that world.
+2. For example, a painted miniature on a desk might guard a tiny stone arch. Follow a river on the paper map into a lava cavern where the arch is life-sized and four adventurers face the living creature. Use this setup only when it fits the brief.
 3. For other themes, tell a similarly connected story. For example, let an orrery's fine brass orbit become a planetary ring hiding a tiny expedition on the left. Keep the right interesting on its own. Make opening the phone change what the viewer understands.
 4. Use image generation for the artwork. If no image tool is available, deliver a ready-to-use prompt and crop instructions and say that no image was rendered. Supply the selected image directly for edits. Adapt this brief, naming the two focal points, the bridge and the lighting:
 
@@ -34,8 +36,8 @@ Inspect the [outside view](assets/outside.png) first and then the [open example]
 
 ## Preserve the craft
 
-- Default to detailed 16-bit pixel art with natural proportions. Use one pixel size, intentional clusters, stepped contours, small bright glints, limited shade ramps and restrained dithering across figures, props, light and background. Avoid smooth painted inserts, blurry gradients, oversized cartoon heads, grid overlays and coarse mosaics.
-- For a native pixel-perfect export, use a **890 × 626** logical grid and enlarge exactly **3×** with nearest neighbor. For the example's pixel density, **748 × 526** at **4×** gives **2992 × 2104**, midpoint **1496**. Keep an approved source's dimensions on isolated edits. Use percentages at other sizes. Never squeeze the subject or shift the fold to fit. If the aspect ratio is wrong, recompose or extend scenery before export.
+- Follow the requested style. If none is specified, default to detailed 16-bit pixel art with natural proportions. For pixel art, use one pixel size, intentional clusters, stepped contours, small bright glints, limited shade ramps and restrained dithering across figures, props, light and background. Avoid smooth painted inserts, blurry gradients, oversized cartoon heads, grid overlays and coarse mosaics.
+- For a native pixel art export, use an **890 × 626** logical grid and enlarge exactly **3×** with nearest neighbor. For the example's pixel density, **748 × 526** at **4×** gives **2992 × 2104**, midpoint **1496**. Keep an approved source's dimensions on isolated edits. Use percentages at other sizes. Never squeeze the subject or shift the fold to fit. If the aspect ratio is wrong, recompose or extend scenery before export.
 - Keep horns, limbs, wings, joints and tails connected. Inspect canonical references for named creatures and locations. Direct the head and visible pupils at the actual target. Preserve the miniature's independent pose. For multiple eyes or heads, check each sightline.
 - When present, roll the same sheet in one continuous cylinder along the complete edge with a spiral at the near end. Use a real seven-die reference: d4, d6, d8, d10, percentile d10, d12, d20. Check valid distinct numbers, percentile tens, perspective and facet shapes. For a front-facing 20, center the apex above the triangular face; five triangles share that vertex. Preserve accepted details on later passes.
 
