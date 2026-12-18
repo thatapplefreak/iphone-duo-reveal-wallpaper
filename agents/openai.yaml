@@ -1,0 +1,4 @@
+interface:
+  display_name: "iPhone Duo Reveal Wallpaper"
+  short_description: "Design one wallpaper with a hidden left-hand scene"
+  default_prompt: "Use $iphone-duo-reveal-wallpaper to create a pixel art wallpaper with a complete outside view and an unexpected reveal when opened."
