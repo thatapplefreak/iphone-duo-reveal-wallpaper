@@ -65,6 +65,38 @@ Substitute your own PNG and a **new** output directory. The script leaves your i
 
 The example is a 748 × 526 pixel grid. The script accepts proportional artwork within 1% of the target aspect ratio. It checks geometry; you decide whether the surprise stays hidden.
 
+## Set it on iPhone Duo
+
+Start from the finished `<subject>.png`. Keep that full-resolution PNG. The [inner display](https://www.apple.com/iphone-duo/specs/) is 2670 × 1878 px in landscape; the [outer display](https://www.apple.com/iphone-duo/specs/) is 1398 × 2034 px. Apple’s wallpaper steps choose a photo from Photos, so the PNG needs to land in the Photos library.
+
+### Get the PNG onto the phone
+
+- **AirDrop.** Send the original PNG from a nearby Mac or iPhone. On a Mac, open the file, click Share, then AirDrop, or drag it onto the phone in Finder’s AirDrop window. [AirDrop](https://support.apple.com/guide/iphone/use-airdrop-to-send-items-to-nearby-devices-iphcd8b9f0af/ios) saves most items in the app they were sent from. Photos sent with AirDrop appear in Photos under Recently Saved. Some items land in Files instead.
+- **iCloud Drive / Files.** Put the PNG in iCloud Drive on a Mac or at [iCloud.com](https://support.apple.com/guide/icloud/upload-and-download-files-mmad632d1df2/icloud). On the phone, open Files, tap Browse, then iCloud Drive. Leave the file as a PNG.
+- **Photos.** Import the PNG into Photos on a Mac (`File > Import`, or drag the file into Photos). With [iCloud Photos](https://support.apple.com/en-us/108782) on, it syncs to the phone. iCloud stores PNG in its original format at full resolution. If Optimize Storage is on, the phone may keep a space-saving copy until the original downloads.
+
+If the file is only in Files, save it into Photos before you set the wallpaper. When you share from Photos, open Options and choose Current to keep the original format. Most Compatible may convert to JPEG.
+
+### Set Lock Screen and Home Screen
+
+Apple’s current iPhone wallpaper docs cover Lock Screen and Home Screen. A separate wallpaper for the outer display versus the inner display is not documented.
+
+1. In Settings, tap Wallpaper, then Add New Wallpaper, then Photos. Or touch and hold the Lock Screen to open the wallpaper gallery, then tap Add.
+2. Pick the PNG. Leave the photo unzoomed and unmoved, then tap Add.
+3. Tap Set as Wallpaper Pair so the same image is used on the Lock Screen and the Home Screen. If you tap Customize Home Screen, leave Blur off so the art stays sharp.
+
+Fold iPhone Duo closed to use the outer display, then [unfold it](https://support.apple.com/guide/iphone/pose-iphone-duo-iphv3p93k1bm/ios) to use the inner display. This series is drawn so the closed view is the right half and opening reveals the left. How iOS fits one landscape PNG to those two displays is not documented. After you set it, check both poses.
+
+### Tips
+
+- Pinch-to-zoom and drag-to-reposition, while customizing a Lock Screen, can shift the fold. Leave the framing as Photos first shows it.
+- Check the clock. The skill leaves the upper part of the closed view calm for the time. If the clock covers the subject, touch and hold the Lock Screen, tap Customize, and change the clock.
+- If Depth Effect or a spatial 3D effect appears, turn it off. Skip the Spatial Scene tab when you add the wallpaper.
+- If the wallpaper shifts when you tilt the phone, turn on Reduce Motion in Settings > Accessibility > Motion. That disables the parallax effect that moves wallpaper as you tilt. Current iPhone wallpaper docs do not list a Perspective Zoom switch.
+- Leave Home Screen Blur off.
+- If a case covers the left edge of the outer display, Settings > Display & Brightness > Shift Left Edge insets that edge.
+- If iOS crops differently than the local preview, run [`scripts/preview.sh`](scripts/preview.sh) again and compare `right-half.png` and `outside-fit.png` with the phone. Real-device crop behavior is not yet verified.
+
 ## License
 
 This project is MIT licensed. See [LICENSE](LICENSE).

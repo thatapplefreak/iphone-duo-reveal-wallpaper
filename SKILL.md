@@ -49,3 +49,4 @@ Run `bash "<skill-dir>/scripts/preview.sh" "<artwork>" "<new-preview-directory>"
 - Inspect **right-half.png** and **outside-fit.png** alone at phone size. Look for a complete subject, clear clock space, no revealing scenery or clipped focal details.
 - Inspect **transition.png** and the full artwork. Check the 48% limit, continuity across the midpoint, gaze, anatomy, prop geometry and consistent pixels. If anything leaks, shift the transformation left and fill with ordinary scenery. Do not mask the problem with a seam.
 - For a local fix, work from the last approved original, composite only the requested region and compare pixels outside it. Keep previews internal. Deliver one full-resolution PNG by default. Use a lowercase hyphenated subject name and `-v2`, `-v3`, etc. for versions.
+- To put the finished PNG on the phone, see [Set it on iPhone Duo](README.md#set-it-on-iphone-duo).
