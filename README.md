@@ -64,3 +64,7 @@ Substitute your own PNG and a **new** output directory. The script leaves your i
 - `transition.png` — the 38–55% strip around the fold for a visual check.
 
 The example is a 748 × 526 pixel grid. The script accepts proportional artwork within 1% of the target aspect ratio. It checks geometry; you decide whether the surprise stays hidden.
+
+## License
+
+This project is MIT licensed. See [LICENSE](LICENSE).

@@ -1,6 +1,7 @@
 ---
 name: iphone-duo-reveal-wallpaper
 description: Create, revise, or check iPhone Duo reveal wallpapers. Use for a foldable wallpaper whose right half is the outside screen and whose left half reveals a surprise when opened, including tabletop fantasy scenes, other themes, and precise edits to existing artwork.
+license: MIT
 ---
 
 # iPhone Duo Reveal Wallpaper
